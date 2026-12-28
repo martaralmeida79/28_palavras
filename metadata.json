@@ -1,0 +1,8 @@
+{
+  "name": "As 28 Palavras",
+  "description": "Aplicação interativa de iniciação à leitura em português europeu baseada no Método das 28 Palavras, com quadros silábicos, áudio em pt-PT, exercícios e jogos educativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
